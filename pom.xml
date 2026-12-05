@@ -27,7 +27,7 @@
             Lokalnie podnosisz go sam na początku każdego laboratorium.
             W GitHub Actions tag lab-N uruchamia reguły laboratorium N.
         -->
-        <lab>3</lab>
+        <lab>4</lab>
     </properties>
 
     <dependencies>
@@ -104,7 +104,8 @@
                     </systemPropertyVariables>
                     <trimStackTrace>true</trimStackTrace>
                     <!-- w raportach nazwy z @DisplayName (np. "R1.03 …"), czytelne w podsumowaniu GitHub Actions -->
-                    <statelessTestsetReporter implementation="org.apache.maven.plugin.surefire.extensions.junit5.JUnit5Xml30StatelessReporter">
+                    <statelessTestsetReporter
+                            implementation="org.apache.maven.plugin.surefire.extensions.junit5.JUnit5Xml30StatelessReporter">
                         <usePhrasedTestSuiteClassName>true</usePhrasedTestSuiteClassName>
                         <usePhrasedTestCaseMethodName>true</usePhrasedTestCaseMethodName>
                     </statelessTestsetReporter>
