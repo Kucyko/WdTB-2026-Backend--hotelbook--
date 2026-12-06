@@ -33,6 +33,6 @@ class P2GuestRepositoryTest {
     void p2GuestsWithCancelledReservation() {
         List<Guest> found = guests.guestsWithStatus(ReservationStatus.CANCELLED);
 
-        assertThat(found).extracting(Guest::getFullName).containsExactly("Maria Lewandowskaa");
+        assertThat(found).extracting(Guest::getFullName).containsExactly("Maria Lewandowska");
     }
 }
